@@ -4,6 +4,7 @@
   - helpful resources: 
     - [deep linking - iOS - Bug With Universal Links - Stack Overflow](https://stackoverflow.com/questions/37369596/ios-bug-with-universal-links)
     - [App Search API Validation Tool - Apple Developer](https://search.developer.apple.com/appsearch-validation-tool/)
+    - [AASA Validator | Branch](https://branch.io/resources/aasa-validator/)
 
 # Questions 
 
