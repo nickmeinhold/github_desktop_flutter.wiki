@@ -38,7 +38,7 @@ Specify your site in firebase.json
 }
 ```
 
-## Firebase Cloud Functions
+# Firebase Cloud Functions
 
 ```
 firebase functions:config:set github.client_id="YOUR_CLIENT_ID" github.client_secret="YOUR_CLIENT_SECRET"
